@@ -1,0 +1,21 @@
+.operation {
+    background-color: #242424;
+    color: white;
+}
+.number {
+    background-color: #3b3b3b;
+    color: white;
+    
+}
+
+.equal {
+    background-color: #DB9EE5;
+    color: #3D2C40;
+   
+}
+button {
+    background-color: transparent;
+    
+
+    
+}

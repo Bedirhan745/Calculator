@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="hesap_makinesi.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:hesap_makinesi"
+    FlyoutBackgroundColor="#2F2F2F"
+    
+    Shell.TitleColor="Black"
+    Shell.ForegroundColor="Black"
+    Shell.FlyoutWidth="250"
+    Title="hesap_makinesi">
+
+
+ 
+
+
+
+    <ShellContent
+        
+        Shell.BackgroundColor="Azure"
+        Icon="calculator.png"
+        Title="Standart"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+   
+    <ShellContent
+        
+        Shell.BackgroundColor="Black"
+        Shell.TitleColor="White"
+        Shell.ForegroundColor="White"
+        Icon="lab.png"
+        Title="Bilimsel"
+        ContentTemplate="{DataTemplate local:Bilimsel}"
+        Route="Bilimsel" />
+
+
+
+
+
+</Shell>

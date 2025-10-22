@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="hesap_makinesi.Bilimsel"
+             Title="Bilimsel"
+             BackgroundColor="Black">
+
+
+    <ContentPage.Resources>
+        <Style Class="ResultButtonEnable" TargetType="Label">
+            <Setter Property="TextColor" Value="#00FF88" />
+            <Setter Property="FontSize" Value="45"/>
+        </Style>
+        <Style Class="ResultButtonDisable" TargetType="Label">
+            <Setter Property="TextColor" Value="Gray" />
+            <Setter Property="FontSize" Value="25"/>
+        </Style>
+        <Style Class="CurrentButtonPassive" TargetType="Label">
+            <Setter Property="FontSize" Value="25"/>
+        </Style>
+        <Style Class="CurrentButtonActive" TargetType="Label">
+            <Setter Property="FontSize" Value="45"/>
+        </Style>
+    </ContentPage.Resources>
+
+
+
+
+
+    <!-- Büyük grid -->
+
+    <Grid RowDefinitions="4.2*,*,*,*,*,*,*,*"
+          ColumnDefinitions="*,*,*,*,*"
+          BackgroundColor="Black"
+          Margin="0,30">
+
+
+         <!-- Küçük grid -->
+        <Grid Grid.Row="0" Grid.ColumnSpan="5"
+                  x:Name="Ekran"
+                  RowDefinitions="Auto,Auto,Auto" 
+                  ColumnDefinitions="*,*,*,*,*"
+                  VerticalOptions="End"
+                  RowSpacing="10">
+
+                <!--1. Satır: History-->
+                <Label x:Name="lblHistory"
+                       IsVisible="false"
+                     Grid.Row="0"
+                     Grid.ColumnSpan="5"              
+                     Text=""
+                     FontSize="20"
+                     TextColor="Gray"
+                     HorizontalTextAlignment="End"/>
+
+                <!--2. Satır: Current input-->
+                <Label x:Name="lblCurrent"
+                      StyleClass="CurrentButtonActive"
+                      Grid.Row="1"
+                      Grid.ColumnSpan="5"    
+                      Text="0"
+                      
+                      TextColor="White"
+                      HorizontalTextAlignment="End"/>
+
+                <!--3. Satır: Result-->
+                <Label x:Name="lblResult"
+                     StyleClass="ResultButtonDisable"
+                     IsVisible="false"
+                     Grid.Row="2"
+                     Grid.ColumnSpan="5"
+                     Text="= "
+                     FontAttributes="Bold"
+                     HorizontalTextAlignment="End"/>
+                    
+            </Grid>
+
+
+
+
+        <Button TextColor="#adadadb0" Text="2nd" FontSize="Medium" 
+           Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#adadadb0" Text="deg" FontSize="Medium" Clicked="degFlagOP" x:Name="degFlagButton"
+            Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#adadadb0" Text="sin" FontSize="Medium" Clicked="TrigonometriClicked" x:Name="btnSin"
+            Grid.Row="1" Grid.Column="2" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#adadadb0" Text="cos" FontSize="Medium" Clicked="TrigonometriClicked" x:Name="btnCos"
+            Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#adadadb0" Text="tan" FontSize="Medium" Clicked="TrigonometriClicked" x:Name="btnTan"
+            Grid.Row="1" Grid.Column="4" Grid.ColumnSpan="1"/>
+
+
+
+        <Button TextColor="#adadadb0" Text="xʸ" FontSize="Medium" Clicked="UsAlClicked"
+   Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#adadadb0" Text="lg" FontSize="Medium"
+    Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#adadadb0" Text="ln" FontSize="Medium"
+    Grid.Row="2" Grid.Column="2" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#adadadb0" Text="(" FontSize="Medium"
+    Grid.Row="2" Grid.Column="3" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#adadadb0" Text=")" FontSize="Medium"
+    Grid.Row="2" Grid.Column="4" Grid.ColumnSpan="1"/>
+
+
+        <Button TextColor="#adadadb0" Text="√x" FontSize="Medium" Clicked="KarekokClicked"
+        Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#92411c" Text="AC" FontSize="Large" FontAttributes="Bold" Clicked="TrashClicked"
+ Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#92411c" ImageSource="move1.png" WidthRequest="60" HeightRequest="50"
+ Grid.Row="3" Grid.Column="2" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#92411c" Text="%" FontSize="28"  
+ Grid.Row="3" Grid.Column="3" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#92411c" Text="÷" FontSize="40" VerticalOptions="Center" Clicked="OperatorClicked"
+ Grid.Row="3" Grid.Column="4" Grid.ColumnSpan="1"/>
+
+
+
+        <Button TextColor="#adadadb0" Text="x!" FontSize="Medium"
+Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="7" FontSize="28"  Clicked="NumClicked"
+ Grid.Row="4" Grid.Column="1" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="8" FontSize="28" Clicked="NumClicked"
+ Grid.Row="4" Grid.Column="2" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="9" FontSize="28"  Clicked="NumClicked"
+ Grid.Row="4" Grid.Column="3" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#92411c" Text="x" FontSize="35" Padding="0"  Clicked="OperatorClicked"
+ Grid.Row="4" Grid.Column="4" Grid.ColumnSpan="1"/>
+
+
+
+
+        <Button TextColor="#adadadb0" Text="¹⁄ₓ" FontSize="Large"
+Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="4" FontSize="28" Clicked="NumClicked"
+ Grid.Row="5" Grid.Column="1" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="5" FontSize="28" Clicked="NumClicked"
+ Grid.Row="5" Grid.Column="2" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="6" FontSize="28"  Clicked="NumClicked"
+ Grid.Row="5" Grid.Column="3" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#92411c" Text="-" FontSize="35" Padding="0" Clicked="OperatorClicked"
+ Grid.Row="5" Grid.Column="4" Grid.ColumnSpan="1"/>
+
+
+
+        <Button TextColor="#adadadb0" Text="π" FontSize="Medium"
+Grid.Row="6" Grid.Column="0" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="1" FontSize="28" Clicked="NumClicked"
+ Grid.Row="6" Grid.Column="1" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="2" FontSize="28" Clicked="NumClicked"
+ Grid.Row="6" Grid.Column="2" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="3" FontSize="28"  Clicked="NumClicked"
+ Grid.Row="6" Grid.Column="3" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#92411c" Text="+" FontSize="35" Padding="0" Clicked="OperatorClicked"
+ Grid.Row="6" Grid.Column="4" Grid.ColumnSpan="1"/>
+
+
+
+        <Button TextColor="#adadadb0" Text="+⁄-" FontSize="Medium"
+Grid.Row="7" Grid.Column="0" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="e" FontSize="27" 
+ Grid.Row="7" Grid.Column="1" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="0" FontSize="28" Clicked="NumClicked"
+ Grid.Row="7" Grid.Column="2" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="#ADADAD" Text="," FontSize="28"  
+ Grid.Row="7" Grid.Column="3" Grid.ColumnSpan="1"/>
+
+        <Button TextColor="White" Text="=" FontSize="35" Padding="0" BackgroundColor="#92411c" WidthRequest="65" HeightRequest="65" CornerRadius="35" Clicked="EqualClicked"
+ Grid.Row="7" Grid.Column="4" Grid.ColumnSpan="1"/>
+
+    </Grid>
+
+
+    
+    
+
+
+
+
+</ContentPage>

@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\hesap_makinesi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E824A10-967B-4063-BFA5-97291CDCE754}|hesap_makinesi\\hesap_makinesi.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\hesap_makinesi\\hesap_makinesi\\bilimsel.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E824A10-967B-4063-BFA5-97291CDCE754}|hesap_makinesi\\hesap_makinesi.csproj|solutionrelative:hesap_makinesi\\bilimsel.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E824A10-967B-4063-BFA5-97291CDCE754}|hesap_makinesi\\hesap_makinesi.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\hesap_makinesi\\hesap_makinesi\\bilimsel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2E824A10-967B-4063-BFA5-97291CDCE754}|hesap_makinesi\\hesap_makinesi.csproj|solutionrelative:hesap_makinesi\\bilimsel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E824A10-967B-4063-BFA5-97291CDCE754}|hesap_makinesi\\hesap_makinesi.csproj|c:\\users\\bedirhan\\desktop\\gorselprogramlama\\odevler\\hesap_makinesi\\hesap_makinesi\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E824A10-967B-4063-BFA5-97291CDCE754}|hesap_makinesi\\hesap_makinesi.csproj|solutionrelative:hesap_makinesi\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\hesap_makinesi\\hesap_makinesi\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "hesap_makinesi\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\hesap_makinesi\\hesap_makinesi\\MainPage.xaml.cs",
+              "RelativeToolTip": "hesap_makinesi\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowB4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T22:04:18.992Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bilimsel.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\hesap_makinesi\\hesap_makinesi\\Bilimsel.xaml.cs",
+              "RelativeDocumentMoniker": "hesap_makinesi\\Bilimsel.xaml.cs",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\hesap_makinesi\\hesap_makinesi\\Bilimsel.xaml.cs",
+              "RelativeToolTip": "hesap_makinesi\\Bilimsel.xaml.cs",
+              "ViewState": "AgIAAOkBAAAAAAAAAAAUwAYCAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T21:03:57.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bilimsel.xaml",
+              "DocumentMoniker": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\hesap_makinesi\\hesap_makinesi\\Bilimsel.xaml",
+              "RelativeDocumentMoniker": "hesap_makinesi\\Bilimsel.xaml",
+              "ToolTip": "C:\\Users\\Bedirhan\\Desktop\\gorselProgramlama\\odevler\\hesap_makinesi\\hesap_makinesi\\Bilimsel.xaml",
+              "RelativeToolTip": "hesap_makinesi\\Bilimsel.xaml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAGEAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-14T21:44:44.482Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

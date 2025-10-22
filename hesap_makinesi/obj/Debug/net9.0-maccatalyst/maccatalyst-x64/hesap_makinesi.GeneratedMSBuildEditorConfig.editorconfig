@@ -1,0 +1,67 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = hesap_makinesi
+build_property.ProjectDir = C:\Users\Bedirhan\Desktop\gorselProgramlama\odevler\hesap_makinesi\hesap_makinesi\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Bedirhan/Desktop/gorselProgramlama/odevler/hesap_makinesi/hesap_makinesi/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = hesap_makinesi.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/Bedirhan/Desktop/gorselProgramlama/odevler/hesap_makinesi/hesap_makinesi/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = hesap_makinesi.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/Bedirhan/Desktop/gorselProgramlama/odevler/hesap_makinesi/hesap_makinesi/Bilimsel.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = hesap_makinesi.Bilimsel.xaml
+build_metadata.AdditionalFiles.TargetPath = Bilimsel.xaml
+build_metadata.AdditionalFiles.RelativePath = Bilimsel.xaml
+
+[C:/Users/Bedirhan/Desktop/gorselProgramlama/odevler/hesap_makinesi/hesap_makinesi/deneme.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = hesap_makinesi.deneme.xaml
+build_metadata.AdditionalFiles.TargetPath = deneme.xaml
+build_metadata.AdditionalFiles.RelativePath = deneme.xaml
+
+[C:/Users/Bedirhan/Desktop/gorselProgramlama/odevler/hesap_makinesi/hesap_makinesi/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = hesap_makinesi.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/Bedirhan/Desktop/gorselProgramlama/odevler/hesap_makinesi/hesap_makinesi/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = hesap_makinesi.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/Bedirhan/Desktop/gorselProgramlama/odevler/hesap_makinesi/hesap_makinesi/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = hesap_makinesi.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/Bedirhan/Desktop/gorselProgramlama/odevler/hesap_makinesi/hesap_makinesi/Resources/Styles/maui.css]
+build_metadata.AdditionalFiles.GenKind = Css
+build_metadata.AdditionalFiles.ManifestResourceName = hesap_makinesi.Resources.Styles.maui.css
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\maui.css
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\maui.css
